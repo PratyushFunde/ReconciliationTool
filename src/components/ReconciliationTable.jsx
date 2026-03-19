@@ -1,11 +1,26 @@
 import React from 'react'
 import { Table, Tag } from "antd";
 
+// const statusColors = {
+//   MATCHED: "green",
+//   MISSING_IN_BANK: "red",
+//   DUPLICATE: "orange",
+//   AMOUNT_MISMATCH: "volcano"
+// };
+
 const statusColors = {
   MATCHED: "green",
+  ROUNDING_DIFFERENCE: "gold",
+  AMOUNT_MISMATCH: "volcano",
+  PARTIAL_SETTLEMENT: "cyan",
+  PARTIAL_MISMATCH: "red",
   MISSING_IN_BANK: "red",
+  EXTRA_IN_BANK: "purple",
   DUPLICATE: "orange",
-  AMOUNT_MISMATCH: "volcano"
+  PENDING_SETTLEMENT: "blue",
+  SETTLED_NEXT_MONTH: "geekblue",
+  INVALID_REFUND: "magenta",
+  BANK_FEE: "default"
 };
 
 const ReconciliationTable = ({data}) => {
